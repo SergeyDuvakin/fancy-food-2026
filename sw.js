@@ -1,4 +1,4 @@
-const BUILD_VERSION = "3.0.1";
+const BUILD_VERSION = "3.0.2";
 const CACHE_NAME = "ff2026-v" + BUILD_VERSION;
 const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./apple-touch-icon-180.png", "./icon-192.png", "./icon-512.png"];
 
